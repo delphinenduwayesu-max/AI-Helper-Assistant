@@ -1,0 +1,262 @@
+[
+  {
+    "topic": "Science",
+    "question": "What is photosynthesis?",
+    "answer": "Photosynthesis is the process by which green plants and some other organisms use sunlight to synthesize foods from carbon dioxide and water. It produces oxygen as a byproduct and occurs in the chloroplasts of plant cells."
+  },
+  {
+    "topic": "Science",
+    "question": "What are the states of matter?",
+    "answer": "The four main states of matter are solid, liquid, gas, and plasma. Solids have a definite shape and volume, liquids have a definite volume but take the shape of their container, gases have neither definite shape nor volume, and plasma is ionized gas."
+  },
+  {
+    "topic": "Science",
+    "question": "What is the theory of relativity?",
+    "answer": "Einstein's theory of relativity consists of special relativity (dealing with objects moving at constant speeds) and general relativity (dealing with gravity as curvature of spacetime). It revolutionized our understanding of space, time, and gravity."
+  },
+  {
+    "topic": "Science",
+    "question": "What is DNA?",
+    "answer": "DNA (deoxyribonucleic acid) is a molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known living organisms. It forms a double helix structure composed of nucleotides."
+  },
+  {
+    "topic": "Science",
+    "question": "What is the periodic table?",
+    "answer": "The periodic table is a tabular arrangement of chemical elements, ordered by their atomic number, electron configuration, and recurring chemical properties. Elements are arranged in rows (periods) and columns (groups)."
+  },
+  {
+    "topic": "Science",
+    "question": "What is Newton's first law of motion?",
+    "answer": "Newton's first law, also known as the law of inertia, states that an object at rest stays at rest and an object in motion stays in motion with the same speed and in the same direction unless acted upon by an unbalanced force."
+  },
+  {
+    "topic": "Science",
+    "question": "What is the water cycle?",
+    "answer": "The water cycle is the continuous movement of water on, above, and below the surface of the Earth. It includes evaporation, condensation, precipitation, and collection, driven by solar energy."
+  },
+  {
+    "topic": "Science",
+    "question": "What is cellular respiration?",
+    "answer": "Cellular respiration is the process by which cells break down glucose and other organic molecules to release energy in the form of ATP. It involves glycolysis, the citric acid cycle, and the electron transport chain."
+  },
+  {
+    "topic": "English",
+    "question": "What is a verb?",
+    "answer": "A verb is a word that expresses an action, state, or occurrence. Examples: run, think, be, have. Verbs are essential components of sentences and show what the subject does or is."
+  },
+  {
+    "topic": "English",
+    "question": "What is the difference between 'their' and 'there'?",
+    "answer": "'Their' is a possessive pronoun showing ownership (their house), while 'there' indicates a place or introduces a sentence topic (over there, there is a cat)."
+  },
+  {
+    "topic": "English",
+    "question": "What are the parts of speech?",
+    "answer": "The eight parts of speech are: nouns (naming words), pronouns (replacing nouns), verbs (action/state words), adjectives (describing words), adverbs (modifying verbs, adjectives, or other adverbs), prepositions (showing relationships), conjunctions (connecting words), and interjections (exclamations)."
+  },
+  {
+    "topic": "English",
+    "question": "What is a metaphor?",
+    "answer": "A metaphor is a figure of speech that directly states that one thing is another thing, suggesting a similarity between them. Example: 'Time is a thief' suggests that time steals moments from our lives."
+  },
+  {
+    "topic": "English",
+    "question": "What is the difference between active and passive voice?",
+    "answer": "In active voice, the subject performs the action (e.g., 'The dog chased the cat'). In passive voice, the subject receives the action (e.g., 'The cat was chased by the dog')."
+  },
+  {
+    "topic": "English",
+    "question": "What are the tenses in English?",
+    "answer": "English has three main tenses: past (actions completed), present (actions happening now), and future (actions to happen). Each has simple, continuous, perfect, and perfect continuous forms."
+  },
+  {
+    "topic": "English",
+    "question": "What is alliteration?",
+    "answer": "Alliteration is the repetition of the same sound or letter at the beginning of consecutive or closely connected words. Example: 'Peter Piper picked a peck of pickled peppers.'"
+  },
+  {
+    "topic": "English",
+    "question": "What is a simile?",
+    "answer": "A simile is a figure of speech that compares two different things using 'like' or 'as'. Example: 'Her smile was as bright as the sun' or 'He fought like a lion'."
+  },
+  {
+    "topic": "History",
+    "question": "Who was the first president of the United States?",
+    "answer": "George Washington was the first president of the United States, serving from April 30, 1789, to March 4, 1797. He was unanimously elected by the Electoral College and is known as the 'Father of His Country.'"
+  },
+  {
+    "topic": "History",
+    "question": "When did World War 2 end?",
+    "answer": "World War 2 ended on September 2, 1945, when Japan formally surrendered aboard the USS Missouri in Tokyo Bay, marking the conclusion of the worldwide military conflict that lasted from 1939 to 1945."
+  },
+  {
+    "topic": "History",
+    "question": "What was the Industrial Revolution?",
+    "answer": "The Industrial Revolution was a period of major industrialization that began in Britain in the late 18th century. It transformed economies from agricultural to industrial, introducing factories, mechanization, and significant social changes."
+  },
+  {
+    "topic": "History",
+    "question": "Who was Cleopatra?",
+    "answer": "Cleopatra VII Philopator was the last active ruler of the Ptolemaic Kingdom of Egypt. She was known for her intelligence, political acumen, and relationships with Roman leaders Julius Caesar and Mark Antony."
+  },
+  {
+    "topic": "History",
+    "question": "What was the Renaissance?",
+    "answer": "The Renaissance was a period in European history marking the transition from the Middle Ages to modernity, covering the 15th and 16th centuries. It was characterized by cultural, artistic, political, and economic 'rebirth' following the Middle Ages."
+  },
+  {
+    "topic": "History",
+    "question": "What was the American Civil War?",
+    "answer": "The American Civil War was fought from 1861 to 1865 between the Union (Northern states) and the Confederacy (Southern states) over issues including slavery, economic differences, and states' rights. The Union victory preserved the United States."
+  },
+  {
+    "topic": "History",
+    "question": "Who was Napoleon Bonaparte?",
+    "answer": "Napoleon Bonaparte was a French military general and political leader who rose to prominence during the French Revolution. He became Emperor of the French and conquered much of continental Europe before his final defeat at Waterloo in 1815."
+  },
+  {
+    "topic": "History",
+    "question": "What was the Cold War?",
+    "answer": "The Cold War was a prolonged state of political and military tension between the Western Bloc (led by the US) and the Eastern Bloc (led by the Soviet Union) from 1947 to 1991, without direct military conflict."
+  },
+  {
+    "topic": "Computers",
+    "question": "What does CPU stand for?",
+    "answer": "CPU stands for Central Processing Unit. It is the primary component of a computer that performs most of the processing inside a computer. It executes instructions from programs and performs basic arithmetic, logical, control, and input/output operations."
+  },
+  {
+    "topic": "Computers",
+    "question": "What is RAM?",
+    "answer": "RAM stands for Random Access Memory. It is the computer's short-term memory, which stores data that the computer needs quick access to. It is volatile memory, meaning it loses its data when power is turned off. More RAM allows for better multitasking."
+  },
+  {
+    "topic": "Computers",
+    "question": "What is an operating system?",
+    "answer": "An operating system is system software that manages computer hardware, software resources, and provides common services for computer programs. Examples include Windows, macOS, Linux, and Android. It acts as an intermediary between users and the computer hardware."
+  },
+  {
+    "topic": "Computers",
+    "question": "What is the difference between hardware and software?",
+    "answer": "Hardware refers to the physical components of a computer system like CPU, monitor, keyboard, hard drive, etc. Software refers to the programs and operating systems that run on the hardware and provide functionality to the computer."
+  },
+  {
+    "topic": "Computers",
+    "question": "What is cloud computing?",
+    "answer": "Cloud computing is the delivery of computing services—including servers, storage, databases, networking, software, and analytics—over the Internet ('the cloud'). It offers faster innovation, flexible resources, and economies of scale."
+  },
+  {
+    "topic": "Computers",
+    "question": "What is cybersecurity?",
+    "answer": "Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks. These cyberattacks are usually aimed at accessing, changing, or destroying sensitive information, extorting money, or interrupting normal business processes."
+  },
+  {
+    "topic": "Computers",
+    "question": "What is artificial intelligence?",
+    "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, and self-correction. Applications include expert systems, natural language processing, and robotics."
+  },
+  {
+    "topic": "Computers",
+    "question": "What is the difference between the Internet and the World Wide Web?",
+    "answer": "The Internet is a global network of interconnected computers and servers that communicate using standard protocols. The World Wide Web is an information system that allows documents and other web resources to be accessed over the Internet using web browsers."
+  },
+  {
+    "topic": "Mathematics",
+    "question": "What is the Pythagorean theorem?",
+    "answer": "The Pythagorean theorem states that in a right-angled triangle, the square of the length of the hypotenuse (the side opposite the right angle) is equal to the sum of the squares of the lengths of the other two sides. Formula: a² + b² = c²"
+  },
+  {
+    "topic": "Mathematics",
+    "question": "What is pi?",
+    "answer": "Pi (π) is a mathematical constant representing the ratio of a circle's circumference to its diameter. Its approximate value is 3.14159. It's an irrational number that continues infinitely without repeating."
+  },
+  {
+    "topic": "Mathematics",
+    "question": "What is algebra?",
+    "answer": "Algebra is a branch of mathematics dealing with symbols and the rules for manipulating those symbols. It's used to represent numbers and quantities in equations and formulas, allowing generalizations of arithmetic operations."
+  },
+  {
+    "topic": "Mathematics",
+    "question": "What is calculus?",
+    "answer": "Calculus is a branch of mathematics that studies continuous change, focusing on derivatives, integrals, limits, functions, and infinite series. It's divided into differential calculus and integral calculus, fundamental to modern science and engineering."
+  },
+  {
+    "topic": "Mathematics",
+    "question": "What are prime numbers?",
+    "answer": "Prime numbers are natural numbers greater than 1 that have no positive divisors other than 1 and themselves. Examples include 2, 3, 5, 7, 11, 13, 17, 19, 23, etc. 2 is the only even prime number."
+  },
+  {
+    "topic": "Mathematics",
+    "question": "What is geometry?",
+    "answer": "Geometry is a branch of mathematics concerned with the properties and relations of points, lines, surfaces, solids, and higher dimensional analogs. It includes Euclidean geometry, coordinate geometry, and many specialized branches."
+  },
+  {
+    "topic": "Mathematics",
+    "question": "What are Fibonacci numbers?",
+    "answer": "The Fibonacci sequence is a series of numbers where each number is the sum of the two preceding ones, usually starting with 0 and 1. The sequence goes: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, etc."
+  },
+  {
+    "topic": "Mathematics",
+    "question": "What is a quadratic equation?",
+    "answer": "A quadratic equation is a second-degree polynomial equation in a single variable x, with the general form ax² + bx + c = 0, where a ≠ 0. Its solutions can be found using the quadratic formula: x = (-b ± √(b²-4ac)) / (2a)."
+  },
+  {
+    "topic": "Quiz",
+    "question": "What are some good study techniques?",
+    "answer": "Effective study techniques include active recall, spaced repetition, the Pomodoro Technique, elaboration, concrete examples, dual coding, and self-testing. Creating a consistent schedule, minimizing distractions, and taking regular breaks also improve learning effectiveness."
+  },
+  {
+    "topic": "Quiz",
+    "question": "How can I remember information better?",
+    "answer": "To remember information better: use spaced repetition, connect new information to existing knowledge, use visual aids, teach the material to someone else, practice active recall, get adequate sleep, and maintain a healthy lifestyle with regular exercise."
+  },
+  {
+    "topic": "Quiz",
+    "question": "What is the best way to prepare for exams?",
+    "answer": "The best exam preparation includes: starting early, creating a study schedule, understanding the exam format, practicing with past papers, forming study groups, reviewing regularly, staying organized, managing stress, and getting enough rest before the exam."
+  },
+  {
+    "topic": "Quiz",
+    "question": "What is time management?",
+    "answer": "Time management is the process of organizing and planning how to divide your time between specific activities. Good time management enables you to work smarter, not harder, helping you complete more in less time."
+  },
+  {
+    "topic": "General",
+    "question": "How many continents are there?",
+    "answer": "There are seven continents: Africa, Antarctica, Asia, Europe, North America, Australia/Oceania, and South America. Some models recognize only six by combining Europe and Asia as Eurasia."
+  },
+  {
+    "topic": "General",
+    "question": "What is the largest mammal?",
+    "answer": "The blue whale is the largest mammal on Earth, reaching lengths of up to 100 feet and weighing as much as 200 tons. It's also the largest known animal to have ever existed in Earth's history."
+  },
+  {
+    "topic": "General",
+    "question": "What is the capital of France?",
+    "answer": "The capital of France is Paris, located in the north-central part of the country. Paris is known as the 'City of Light' and is famous for its art, fashion, gastronomy, and culture."
+  },
+  {
+    "topic": "General",
+    "question": "What is the smallest country in the world?",
+    "answer": "Vatican City is the smallest country in the world, with an area of approximately 0.17 square miles (0.44 square kilometers). It's an enclave located entirely within Rome, Italy."
+  },
+  {
+    "topic": "General",
+    "question": "What is the longest river in the world?",
+    "answer": "The Nile River in Africa is traditionally considered the world's longest river, with a length of about 4,135 miles (6,650 kilometers). However, some studies suggest the Amazon may be slightly longer."
+  },
+  {
+    "topic": "General",
+    "question": "What is the deepest ocean trench?",
+    "answer": "The Mariana Trench in the western Pacific Ocean is the deepest ocean trench and the deepest location on Earth. Its deepest point, Challenger Deep, reaches approximately 36,200 feet (11,034 meters) below sea level."
+  },
+  {
+    "topic": "General",
+    "question": "What is the fastest land animal?",
+    "answer": "The cheetah is the fastest land animal, capable of reaching speeds up to 70 mph (112 km/h) in short bursts. It's built for speed with a lightweight frame, long legs, and a flexible spine."
+  },
+  {
+    "topic": "General",
+    "question": "What is the largest desert?",
+    "answer": "Antarctica is technically the largest desert in the world, as it receives less than 10 inches of precipitation per year. The Sahara Desert is the largest hot desert, covering approximately 3.6 million square miles."
+  }
+]
